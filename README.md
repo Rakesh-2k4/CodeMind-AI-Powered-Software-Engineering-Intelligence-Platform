@@ -434,7 +434,7 @@ AI-powered Gemini review depends on API availability and quota and has not yet b
 
 
 
-\*\*Gowravam Sai Navya\*\*
+\*\*Sharabu Rakesh\*\*
 
 
 
@@ -442,7 +442,7 @@ B.Tech – Computer Science and Engineering (Cyber Security)
 
 
 
-GitHub: https://github.com/sainavyagowravam2004
+GitHub: https://github.com/Rakesh-2k4/
 
 
 
